@@ -1,1 +1,1 @@
-# memory_card
+print('hi')
